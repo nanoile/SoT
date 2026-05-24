@@ -1,0 +1,42 @@
+# Data & weights
+data/
+*.pth
+*.pth.tar
+*.zip
+model.pth
+
+# Third-party repos (clone via scripts)
+repos/
+
+# Logs & caches
+logs/
+results/logs/
+*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Tracking raw outputs (large)
+results/LaSOT/
+results/ostrack/
+results/profile/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local-only docs (content merged into README)
+EXP.md
+RUN.md
+FOREEND.md
+docs/
+
+# App (optional local demo)
+app/
